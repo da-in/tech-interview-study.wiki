@@ -38,6 +38,6 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 ### 📌 History
 |Date      |Dain|Doha|Inkyu|KyuHyun|
 |----------|-----|-----|-----|-----|
-|2022-12-06|브라우저 동작 방법|HTTP Request Method|-|
-|2022-12-07||
-|2022-12-08||
+|2022-12-06|브라우저(Browser)와 렌더링(Rendering)|HTTP Request Method|-|-|
+|2022-12-07|-|-|-|-|
+|2022-12-08|-|-|-|-|
