@@ -39,5 +39,5 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |Date      |Dain|Doha|Inkyu|KyuHyun|
 |----------|-----|-----|-----|-----|
 |2022-12-06|브라우저와 렌더링|HTTP Request Method|-|-|
-|2022-12-07|-|-|-|-|
+|2022-12-07|-|REST API|-|-|
 |2022-12-08|-|-|-|-|
