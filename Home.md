@@ -42,4 +42,4 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-07|UX/UX|REST API|-|-|
 |2022-12-08|크로스브라우징|HTTP Status Code|-|-|
 |2022-12-09|CSR & SSR|쿠키(Cookie) & 세션(Session)|-|-|
-|2022-12-12|웹 서버와 WAS의 차이점|쿠키(Cookie) & 세션(Session)|-|-|
+|2022-12-12|웹서버와 WAS|-|-|-|
