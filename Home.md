@@ -43,4 +43,4 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-08|크로스브라우징|HTTP Status Code|-|-|
 |2022-12-09|CSR & SSR|쿠키(Cookie) & 세션(Session)|-|-|
 |2022-12-12|웹서버와 WAS|CSRF & XSS|-|-|
-|2022-12-13|-|OAuth|-|-|
+|2022-12-13|JWT|OAuth|-|-|
