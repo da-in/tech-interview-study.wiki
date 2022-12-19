@@ -45,7 +45,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-12|웹서버와 WAS|CSRF & XSS|-|-|
 |2022-12-13|JWT|OAuth|-|-|
 |2022-12-14|실수 표현|중앙처리장치(CPU) 작동 원리|컴퓨터의 구성|-|
-|2022-12-15|Heap|TDD(지각)|메모리|-|
-|2022-12-16|❌|로드 밸런싱(Load Balancing)|이상|세마포어&뮤텍스|
+|2022-12-15|Heap|📛 TDD|메모리|-|
+|2022-12-16|📛|로드 밸런싱(Load Balancing)|이상|세마포어&뮤텍스|
 |2022-12-19|Stack & Queue& Deque|HTTP & HTTPS||대칭키 & 공개키|
 
