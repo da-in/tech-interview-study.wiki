@@ -49,4 +49,4 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-16|📛|로드 밸런싱(Load Balancing)|이상|세마포어&뮤텍스|
 |2022-12-19|Stack & Queue& Deque|HTTP & HTTPS|객체지향 5원칙|대칭키 & 공개키|
 |2022-12-20|Join|키(Key) 정리|📛|B-Tree & B+-Tree|
-|2022-12-21|||Array|📛|
+|2022-12-21|LinkedList||Array|📛|
