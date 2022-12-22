@@ -50,4 +50,4 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-19|Stack & Queue& Deque|HTTP & HTTPS|객체지향 5원칙|대칭키 & 공개키|
 |2022-12-20|Join|키(Key) 정리|📛|B-Tree & B+-Tree|
 |2022-12-21|Linked List|OSI 7 계층|Array|📛|
-|2022-12-22|📛|SQL vs NoSQL||📛|
+|2022-12-22|📛|SQL vs NoSQL|BubbleSort|📛|
