@@ -51,7 +51,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-20|Join|키(Key) 정리|📛|B-Tree & B+-Tree|
 |2022-12-21|Linked List|OSI 7 계층|Array|📛|
 |2022-12-22|📛|SQL vs NoSQL|BubbleSort|트리(Tree)|
-|2022-12-23|시간복잡도와 공간복잡도||싱글톤 패턴|📛|
+|2022-12-23|시간복잡도와 공간복잡도|마이크로서비스 아키텍처(MSA)|싱글톤 패턴|📛|
 |2022-12-26|해시(Hash)|데브옵스(DevOps)|📛||
 |2022-12-27|||||
 |2022-12-28|||||
