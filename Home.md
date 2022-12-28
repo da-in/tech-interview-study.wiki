@@ -54,7 +54,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-23|시간복잡도와 공간복잡도|마이크로서비스 아키텍처(MSA)|싱글톤 패턴|📛|
 |2022-12-26|Hash|데브옵스(DevOps)|📛|B-Tree & B+-Tree|
 |2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|
-|2022-12-28|||정규화||
+|2022-12-28|||정규화|PCB와 Context Switching|
 |2022-12-29|||||
 |2022-12-30|||||
 
