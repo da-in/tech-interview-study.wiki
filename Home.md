@@ -54,7 +54,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-23|시간복잡도와 공간복잡도|Micro Service Architecture|싱글톤 패턴|📛|
 |2022-12-26|Hash|데브옵스(DevOps)|📛|B-Tree & B+-Tree|
 |2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|
-|2022-12-28|Interrupt|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|
+|2022-12-28|트라이(Trie)|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|
 |2022-12-29|||||
 |2022-12-30|||||
 
