@@ -55,6 +55,6 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-26|Hash|데브옵스(DevOps)|📛|B-Tree & B+-Tree|
 |2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|
 |2022-12-28|Trie|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|
-|2022-12-29||퀵 정렬(Quick Sort)|||
+|2022-12-29||퀵 정렬(Quick Sort)||Race Condition|
 |2022-12-30|||||
 
