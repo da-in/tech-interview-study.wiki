@@ -38,23 +38,23 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 ### 📌 History
 |Date      |Dain|Doha|Inkyu|KyuHyun|SoJeong|
 |----------|-----|-----|-----|-----|-------|
-|2022-12-06|브라우저와 렌더링|HTTP Request Method|-|-|
-|2022-12-07|UX/UX|REST API|-|-|
-|2022-12-08|크로스브라우징|HTTP Status Code|-|-|
-|2022-12-09|CSR & SSR|쿠키(Cookie) & 세션(Session)|-|-|
-|2022-12-12|웹서버와 WAS|CSRF & XSS|-|-|
-|2022-12-13|JWT|OAuth|-|-|
-|2022-12-14|실수 표현|중앙처리장치(CPU) 작동 원리|컴퓨터의 구성|-|
-|2022-12-15|Heap|TDD 📛|메모리|-|
-|2022-12-16|📛|로드 밸런싱(Load Balancing)|이상|세마포어&뮤텍스|
-|2022-12-19|Stack & Queue& Deque|HTTP & HTTPS|객체지향 5원칙|대칭키 & 공개키|
-|2022-12-20|Join|키(Key) 정리|📛|트리(Tree)|
-|2022-12-21|Linked List|OSI 7 계층|Array|📛|
-|2022-12-22|📛|SQL vs NoSQL|BubbleSort|이진탐색트리|
-|2022-12-23|시간복잡도와 공간복잡도|Micro Service Architecture|싱글톤 패턴|📛|
-|2022-12-26|Hash|데브옵스(DevOps)|📛|B-Tree & B+-Tree|
-|2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|
-|2022-12-28|Trie|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|
-|2022-12-29||퀵 정렬(Quick Sort)||Race Condition|
-|2022-12-30|||||언어입문-조건문|
+|2022-12-06|브라우저와 렌더링|HTTP Request Method|-|-|-|
+|2022-12-07|UX/UX|REST API|-|-|-|
+|2022-12-08|크로스브라우징|HTTP Status Code|-|-|-|
+|2022-12-09|CSR & SSR|쿠키(Cookie) & 세션(Session)|-|-|-|
+|2022-12-12|웹서버와 WAS|CSRF & XSS|-|-|-|
+|2022-12-13|JWT|OAuth|-|-|-|
+|2022-12-14|실수 표현|중앙처리장치(CPU) 작동 원리|컴퓨터의 구성|-|-|
+|2022-12-15|Heap|TDD 📛|메모리|-|-|
+|2022-12-16|📛|로드 밸런싱(Load Balancing)|이상|세마포어&뮤텍스|-|
+|2022-12-19|Stack & Queue& Deque|HTTP & HTTPS|객체지향 5원칙|대칭키 & 공개키|-|
+|2022-12-20|Join|키(Key) 정리|📛|트리(Tree)|-|
+|2022-12-21|Linked List|OSI 7 계층|Array|📛|-|
+|2022-12-22|📛|SQL vs NoSQL|BubbleSort|이진탐색트리|-|
+|2022-12-23|시간복잡도와 공간복잡도|Micro Service Architecture|싱글톤 패턴|📛|-|
+|2022-12-26|Hash|데브옵스(DevOps)|📛|B-Tree & B+-Tree|-|
+|2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|-|
+|2022-12-28|Trie|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|-|
+|2022-12-29||퀵 정렬(Quick Sort)|📛|Race Condition|언어입문-조건문|
+|2022-12-30||||||
 
