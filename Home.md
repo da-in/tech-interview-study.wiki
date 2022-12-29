@@ -51,7 +51,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-20|Join|키(Key) 정리|📛|트리(Tree)|-|
 |2022-12-21|Linked List|OSI 7 계층|Array|📛|-|
 |2022-12-22|📛|SQL vs NoSQL|BubbleSort|이진탐색트리|-|
-|2022-12-23|시간복잡도와 공간복잡도|Micro Service Architecture|싱글톤 패턴|📛|-|
+|2022-12-23|시간 & 공간복잡도|Micro Service Architecture|싱글톤 패턴|📛|-|
 |2022-12-26|Hash|데브옵스(DevOps)|📛|B-Tree & B+-Tree|-|
 |2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|-|
 |2022-12-28|Trie|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|-|
