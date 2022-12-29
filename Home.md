@@ -41,7 +41,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-06|브라우저와 렌더링|HTTP Request Method|-|-|-|
 |2022-12-07|UX/UX|REST API|-|-|-|
 |2022-12-08|크로스브라우징|HTTP Status Code|-|-|-|
-|2022-12-09|CSR & SSR|쿠키(Cookie) & 세션(Session)|-|-|-|
+|2022-12-09|CSR & SSR|Cookie&Session|-|-|-|
 |2022-12-12|웹서버와 WAS|CSRF & XSS|-|-|-|
 |2022-12-13|JWT|OAuth|-|-|-|
 |2022-12-14|실수 표현|중앙처리장치(CPU) 작동 원리|컴퓨터의 구성|-|-|
