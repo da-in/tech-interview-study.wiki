@@ -56,7 +56,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2022-12-27|Design Pattern|선택 정렬(Selection Sort)|정규화|📛|-|
 |2022-12-28|Trie|삽입 정렬(Insertion Sort)|정규화|PCB와 Context Switching|-|
 |2022-12-29|로그레벨|퀵 정렬(Quick Sort)|DFS & BFS 📛|Race Condition|언어입문-조건문|
-|2022-12-30|프로세스&스레드||취업!|컴포지트 패턴||
+|2022-12-30|프로세스&스레드||💚취업💚|컴포지트 패턴||
 |2023-01-02||||||
 |2023-01-03||||||
 |2023-01-04||||||
