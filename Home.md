@@ -61,7 +61,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-04|Prototype|병합 정렬(Merge Sort)||페이징&세그먼테이션(PDF)|
 |2023-01-05|Blocking, Synchronous|📛||옵저버 패턴|
 |2023-01-06|팩토리 메소드 패턴|||TLS/SSL handshake|
-|2023-01-09|추상 팩토리 패턴||||
+|2023-01-09|추상 팩토리 패턴|인덱스(INDEX)|||
 |2023-01-10|||||
 |2023-01-11|||||
 |2023-01-12|||||
