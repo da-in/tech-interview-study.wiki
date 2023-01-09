@@ -60,7 +60,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-03|프로세스 주소 공간|탬플릿 메소드 패턴||데드락|
 |2023-01-04|Prototype|병합 정렬(Merge Sort)||페이징&세그먼테이션(PDF)|
 |2023-01-05|Blocking, Synchronous|📛||옵저버 패턴|
-|2023-01-06|팩토리 메소드 패턴|||TLS/SSL handshake|
+|2023-01-06|팩토리 메소드 패턴|힙 정렬(Heap Sort)||TLS/SSL handshake|
 |2023-01-09|추상 팩토리 패턴|인덱스(INDEX)||이분 탐색(Binary Search)|
 |2023-01-10|||||
 |2023-01-11|||||
