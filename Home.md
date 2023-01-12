@@ -64,6 +64,6 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-09|추상 팩토리 패턴|인덱스(INDEX)||이분 탐색(Binary Search)|
 |2023-01-10|CORS|DP||인터럽트(Interrupt)|
 |2023-01-11|CSS|레디스(Redis)||DOM|
-|2023-01-12|Array&ArrayList&LinkedList|객체 지향 프로그래밍|||
+|2023-01-12|Array & List|객체 지향 프로그래밍|||
 |2023-01-13|||||
 
