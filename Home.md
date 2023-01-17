@@ -67,4 +67,7 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-11|CSS|레디스(Redis)||DOM|
 |2023-01-12|Array & List|객체 지향 프로그래밍||DOM(Re)|
 |2023-01-13|Hoisting|||스트레티지 패턴|
-|2023-01-16|Normalize.css, Reset.css||||
+|2023-01-16|Normalize.css, Reset.css|||기수 정렬(Radix Sort)|
+|2023-01-18|||||
+|2023-01-19|||||
+|2023-01-20|||||
