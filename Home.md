@@ -66,8 +66,8 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-10|CORS|DP||인터럽트(Interrupt)|
 |2023-01-11|CSS|레디스(Redis)||DOM|
 |2023-01-12|Array & List|객체 지향 프로그래밍||DOM(Re)|
-|2023-01-13|Hoisting|||스트레티지 패턴|
+|2023-01-13|Hoisting|Java 컴파일과정||스트레티지 패턴|
 |2023-01-16|TCP Handshake|-||기수 정렬(Radix Sort)|
-|2023-01-18|IPC|||계수 정렬(Count Sort)|
+|2023-01-18|IPC|SQL Injection||계수 정렬(Count Sort)|
 |2023-01-19|||||
 |2023-01-20|||||
