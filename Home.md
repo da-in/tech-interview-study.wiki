@@ -69,5 +69,5 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-13|Hoisting|Java 컴파일과정||스트레티지 패턴|
 |2023-01-16|TCP Handshake|-||기수 정렬(Radix Sort)|
 |2023-01-18|IPC|SQL Injection||계수 정렬(Count Sort)|
-|2023-01-19||다익스트라(Dijkstra) 알고리즘||시스템 콜(System Call)|
+|2023-01-19|📛|다익스트라(Dijkstra) 알고리즘||시스템 콜(System Call)|
 |2023-01-20|||||
