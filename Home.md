@@ -70,4 +70,5 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-16|TCP Handshake|-||기수 정렬(Radix Sort)|
 |2023-01-18|IPC|SQL Injection||계수 정렬(Count Sort)|
 |2023-01-19|📛|Dijkstra||시스템 콜(System Call)|
-|2023-01-20|저장 프로시저|캐시 메모리||TCP & UDP|
+|2023-01-20|저장 프로시저|📛||TCP & UDP|
+|2023-01-20||캐시 메모리|||
