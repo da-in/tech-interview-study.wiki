@@ -72,3 +72,4 @@ ex) [Algorithm] Add Diagram DFS&BFS.md
 |2023-01-19|📛|Dijkstra||시스템 콜(System Call)|
 |2023-01-20|저장 프로시저|📛||TCP & UDP|
 |2023-01-25|비트마스크(BitMask)|캐시 메모리||최장 증가 수열(LIS)|
+|2023-01-26|최소 공통 조상(LCA)||||
