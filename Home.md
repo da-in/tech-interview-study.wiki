@@ -107,11 +107,11 @@
 - [ ] DOM
 - [ ] Reflow&Repaint
 - [ ] 쿠키(Cookie) & 세션(Session)
-- [ ] HTTP Request Methods
-- [ ] HTTP Status Code
-- [ ] CORS
-- [ ] REST
-- [ ] 웹서버와 WAS
+- [x] HTTP Request Methods
+- [x] HTTP Status Code
+- [x] CORS
+- [x] REST
+- [x] 웹서버와 WAS
 - [ ] OAuth
 - [ ] JWT(JSON Web Token)
 - [ ] Authentication and Authorization
