@@ -8,7 +8,7 @@
 |----------|-----|-----|-----|-----|-----|
 |2023-09-04|HTTP Requset Method<br/>HTTP Status Code|TCP & UDP|Block, Non-Block, Sync, Async|-|정규화|
 |2023-09-07|REST|세션 & 쿠키|프로세스, 스레드|-|-|
-|2023-09-10|CORS|TCP/IP 흐름제어 & 혼잡제어|대칭키 & 공개키|DB 인덱스|트랜잭션|
+|2023-09-10|CORS|TCP/IP 흐름제어 & 혼잡제어|대칭키 & 공개키|인덱스(INDEX)|트랜잭션|
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
 |2023-09-18|웹서버와 WAS||pcb와 context switching|||
 
@@ -47,7 +47,7 @@
 - [ ] SQL vs NoSQL
 - [ ] 정규화(Nomalization)
 - [ ] 이상(Anomaly)
-- [ ] 인덱스(INDEX)
+- [x] 인덱스(INDEX)
 - [ ] 트랜잭션(Transaction)
 - [ ] 트랜잭션 격리 수준(Transaction Isolation Level)
 - [ ] [저장 프로시저(Stroed Procedure)
@@ -73,7 +73,7 @@
 - [ ] 시스템 콜(System Call)
 - [x] PCB와 Context Switching
 - [ ] IPC(Inter Process Communication)
-- [ ] CPU 스케줄링
+- [x] CPU 스케줄링
 - [ ] 데드락(DeadLock)
 - [ ] Race Condition
 - [ ] 세마포어(Semaphore) & 뮤텍스(Mutex)
