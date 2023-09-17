@@ -71,7 +71,7 @@
 - [ ] 프로세스 주소 공간
 - [ ] 인터럽트(Interrupt)
 - [ ] 시스템 콜(System Call)
-- [ ] PCB와 Context Switching
+- [x] PCB와 Context Switching
 - [ ] IPC(Inter Process Communication)
 - [ ] CPU 스케줄링
 - [ ] 데드락(DeadLock)
