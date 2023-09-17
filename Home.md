@@ -1,5 +1,7 @@
 # Season 2 : Refactoring
 
+2023.09.04 ~ 2023.11.02 완료 목표
+
 ## 📌 History
 
 |Date      |Dain|Kyuhyun|Jiwon|HyukSoon|Jamin|
