@@ -14,7 +14,7 @@
 
 <br/>
 
-## TODO
+## 📌 TODO
 
 ### :desktop_computer: Computer Architecture
 
