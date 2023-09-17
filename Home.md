@@ -54,9 +54,9 @@
 ### :satellite: Network
 
 - [ ] OSI 7 계층
-- [ ] TCP & UDP
+- [x] TCP & UDP
 - [ ] TCP 3 way handshake & 4 way handshake
-- [ ] TCP/IP 흐름제어 & 혼잡제어
+- [x] TCP/IP 흐름제어 & 혼잡제어
 - [ ] 대칭키 & 공개키
 - [ ] HTTP & HTTPS
 - [ ] TLS/SSL handshake
@@ -106,7 +106,7 @@
 - [ ] 브라우저와 렌더링
 - [ ] DOM
 - [ ] Reflow&Repaint
-- [ ] 쿠키(Cookie) & 세션(Session)
+- [x] 쿠키(Cookie) & 세션(Session)
 - [x] HTTP Request Methods
 - [x] HTTP Status Code
 - [x] CORS
