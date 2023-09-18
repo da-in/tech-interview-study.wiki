@@ -60,7 +60,7 @@
 - [ ] TCP 3 way handshake & 4 way handshake
 - [x] TCP/IP 흐름제어 & 혼잡제어
 - [x] 대칭키 & 공개키
-- [ ] HTTP & HTTPS
+- [x] HTTP & HTTPS
 - [ ] TLS/SSL handshake
 - [ ] 로드 밸런싱(Load Balancing)
 
