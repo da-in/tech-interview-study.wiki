@@ -11,7 +11,7 @@
 |2023-09-10|CORS|TCP/IP 흐름제어 & 혼잡제어|대칭키 & 공개키|인덱스(INDEX)|트랜잭션|
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN||
-|2023-09-21|-|-|인터럽트|-|-|
+|2023-09-21|-|-|시스템 콜|-|-|
 
 <br/>
 
@@ -70,8 +70,8 @@
 - [ ] 운영체제란
 - [x] 프로세스 & 스레드
 - [ ] 프로세스 주소 공간
-- [x] 인터럽트(Interrupt)
-- [ ] 시스템 콜(System Call)
+- [ ] 인터럽트(Interrupt)
+- [x] 시스템 콜(System Call)
 - [x] PCB와 Context Switching
 - [ ] IPC(Inter Process Communication)
 - [x] CPU 스케줄링
