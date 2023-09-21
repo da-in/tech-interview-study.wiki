@@ -10,7 +10,7 @@
 |2023-09-07|REST|세션 & 쿠키|프로세스, 스레드|-|-|
 |2023-09-10|CORS|TCP/IP 흐름제어 & 혼잡제어|대칭키 & 공개키|인덱스(INDEX)|트랜잭션|
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
-|2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN||
+|2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
 |2023-09-21|-|-|시스템 콜|-|-|
 
 <br/>
@@ -46,10 +46,10 @@
 - [ ] JOIN
 - [ ] SQL Injection
 - [ ] SQL vs NoSQL
-- [ ] 정규화(Nomalization)
+- [x] 정규화(Nomalization)
 - [ ] 이상(Anomaly)
 - [x] 인덱스(INDEX)
-- [ ] 트랜잭션(Transaction)
+- [x] 트랜잭션(Transaction)
 - [ ] 트랜잭션 격리 수준(Transaction Isolation Level)
 - [ ] [저장 프로시저(Stroed Procedure)
 - [ ] [레디스(Redis)
