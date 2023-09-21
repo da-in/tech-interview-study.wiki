@@ -70,7 +70,7 @@
 - [ ] 운영체제란
 - [x] 프로세스 & 스레드
 - [ ] 프로세스 주소 공간
-- [ ] 인터럽트(Interrupt)
+- [x] 인터럽트(Interrupt)
 - [ ] 시스템 콜(System Call)
 - [x] PCB와 Context Switching
 - [ ] IPC(Inter Process Communication)
