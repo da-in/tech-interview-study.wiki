@@ -86,7 +86,7 @@
 
 ### :hatching_chick: Algorithm
 
-- [ ] 시간복잡도와 공간복잡도
+- [x] 시간복잡도와 공간복잡도
 - [ ] 거품 정렬(Bubble Sort)
 - [ ] 선택 정렬(Selection Sort)
 - [ ] 삽입 정렬(Insertion Sort)
@@ -95,7 +95,7 @@
 - [ ] 힙 정렬(Heap Sort)
 - [ ] 기수 정렬(Radix Sort)
 - [ ] 계수 정렬(Count Sort)
-- [ ] 이분 탐색(Binary Search)
+- [x] 이분 탐색(Binary Search)
 - [ ] 해시 테이블 구현
 - [ ] DFS & BFS
 - [ ] 최장 증가 수열(LIS)
