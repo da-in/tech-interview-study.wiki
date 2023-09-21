@@ -11,7 +11,7 @@
 |2023-09-10|CORS|TCP/IP 흐름제어 & 혼잡제어|대칭키 & 공개키|인덱스(INDEX)|트랜잭션|
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
-|2023-09-21|-|-|시스템 콜|-|시간복잡도와 공간복잡도, 이분 탐색|
+|2023-09-21|CSR/SSR|-|시스템 콜|-|시간복잡도와 공간복잡도, 이분 탐색|
 
 <br/>
 
@@ -120,7 +120,7 @@
 - [ ] Authentication and Authorization
 - [ ] 로그레벨
 - [ ] UI/UX
-- [ ] CSR & SSR
+- [x] CSR & SSR
 - [ ] Cross Browsing
 - [ ] Vue.js vs React
 - [ ] 네이티브 앱 & 웹 앱 & 하이브리드 앱
