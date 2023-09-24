@@ -12,7 +12,7 @@
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
-|2023-09-25|로그레벨|||||
+|2023-09-25|로그레벨||인터럽트|||
 |2023-10-02||||||
 
 
@@ -73,7 +73,7 @@
 - [ ] 운영체제란
 - [x] 프로세스 & 스레드
 - [ ] 프로세스 주소 공간
-- [ ] 인터럽트(Interrupt)
+- [x] 인터럽트(Interrupt)
 - [x] 시스템 콜(System Call)
 - [x] PCB와 Context Switching
 - [ ] IPC(Inter Process Communication)
