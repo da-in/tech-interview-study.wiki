@@ -121,7 +121,7 @@
 - [ ] OAuth
 - [ ] JWT(JSON Web Token)
 - [ ] Authentication and Authorization
-- [ ] 로그레벨
+- [x] 로그레벨
 - [ ] UI/UX
 - [x] CSR & SSR
 - [ ] Cross Browsing
