@@ -12,7 +12,7 @@
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
-|2023-09-25|로그레벨|TCP Handshake|인터럽트|||
+|2023-09-25|로그레벨|TCP Handshake|인터럽트||데드락|
 |2023-10-02||||||
 
 
@@ -54,8 +54,8 @@
 - [x] 인덱스(INDEX)
 - [x] 트랜잭션(Transaction)
 - [ ] 트랜잭션 격리 수준(Transaction Isolation Level)
-- [ ] [저장 프로시저(Stroed Procedure)
-- [ ] [레디스(Redis)
+- [ ] 저장 프로시저(Stroed Procedure)
+- [ ] 레디스(Redis)
 
 ### :satellite: Network
 
@@ -78,12 +78,12 @@
 - [x] PCB와 Context Switching
 - [ ] IPC(Inter Process Communication)
 - [x] CPU 스케줄링
-- [ ] 데드락(DeadLock)
+- [x] 데드락(DeadLock)
 - [ ] Race Condition
 - [ ] 세마포어(Semaphore) & 뮤텍스(Mutex)
 - [ ] 페이징 & 세그먼테이션 (PDF)
 - [x] Blocking, Non-blocking, Synchronous, Asynchronous
-- [ ] 페이지 교체 알고리즘
+- [x] 페이지 교체 알고리즘
 - [ ] 메모리 관리(Memory Management)
 - [ ] 파일 시스템
 
