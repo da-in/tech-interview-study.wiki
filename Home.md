@@ -12,7 +12,7 @@
 |2023-09-14|💊|💊|OSI 7계층|CPU 스케줄링|페이지 교체 알고리즘|
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
-|2023-09-25|로그레벨||인터럽트|||
+|2023-09-25|로그레벨|TCP Handshake|인터럽트|||
 |2023-10-02||||||
 
 
@@ -61,7 +61,7 @@
 
 - [x] OSI 7 계층
 - [x] TCP & UDP
-- [ ] TCP 3 way handshake & 4 way handshake
+- [x] TCP 3 way handshake & 4 way handshake
 - [x] TCP/IP 흐름제어 & 혼잡제어
 - [x] 대칭키 & 공개키
 - [x] HTTP & HTTPS
