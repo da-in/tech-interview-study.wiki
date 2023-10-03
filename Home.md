@@ -128,7 +128,7 @@
 - [ ] Vue.js vs React
 - [ ] 네이티브 앱 & 웹 앱 & 하이브리드 앱
 - [ ] PWA(Progressive Web App)
-- [ ] CSRF & XSS
+- [x] CSRF & XSS
 - [ ] 웹 성능 최적화
 - [ ] CSS Methodology
 - [ ] CSS
