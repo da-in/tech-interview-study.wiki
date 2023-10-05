@@ -13,7 +13,7 @@
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
 |2023-09-25|로그레벨|TCP Handshake|인터럽트|❌1000|데드락|
-|2023-10-05|CSRF & XSS|로드밸런싱|IPC|||
+|2023-10-05|CSRF & XSS|로드밸런싱|IPC|트랜잭션 격리 수준||
 |2023-10-12||||||
 
 <br/>
@@ -53,7 +53,7 @@
 - [ ] 이상(Anomaly)
 - [x] 인덱스(INDEX)
 - [x] 트랜잭션(Transaction)
-- [ ] 트랜잭션 격리 수준(Transaction Isolation Level)
+- [x] 트랜잭션 격리 수준(Transaction Isolation Level)
 - [ ] 저장 프로시저(Stroed Procedure)
 - [ ] 레디스(Redis)
 
