@@ -13,7 +13,7 @@
 |2023-09-18|웹서버와 WAS|HTTP & HTTPS|pcb와 context switching|JOIN|-|
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
 |2023-09-25|로그레벨|TCP Handshake|인터럽트|❌1000|데드락|
-|2023-10-05|CSRF & XSS||IPC|||
+|2023-10-05|CSRF & XSS|로드밸런싱|IPC|||
 |2023-10-12||||||
 
 <br/>
@@ -66,7 +66,7 @@
 - [x] 대칭키 & 공개키
 - [x] HTTP & HTTPS
 - [ ] TLS/SSL handshake
-- [ ] 로드 밸런싱(Load Balancing)
+- [x] 로드 밸런싱(Load Balancing)
 
 ### :rotating_light: Operating System
 
