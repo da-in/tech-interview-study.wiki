@@ -14,7 +14,7 @@
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
 |2023-09-25|로그레벨|TCP Handshake|인터럽트|❌1000|데드락|
 |2023-10-05|CSRF & XSS|로드밸런싱|IPC|트랜잭션 격리 수준|세마포어(Semaphore) & 뮤텍스(Mutex)|
-|2023-10-12||||||
+|2023-10-12||TLS/SSL handshake||||
 
 <br/>
 
@@ -65,7 +65,7 @@
 - [x] TCP/IP 흐름제어 & 혼잡제어
 - [x] 대칭키 & 공개키
 - [x] HTTP & HTTPS
-- [ ] TLS/SSL handshake
+- [x] TLS/SSL handshake
 - [x] 로드 밸런싱(Load Balancing)
 
 ### :rotating_light: Operating System
