@@ -24,7 +24,7 @@
 
 ### :desktop_computer: Computer Architecture
 
-- [ ] 컴퓨터의 구성
+- [x] 컴퓨터의 구성
 - [ ] 중앙처리장치(CPU) 작동 원리
 - [ ] 캐시 메모리
 - [ ] 실수 표현(고정소수점&부동 소수점)
