@@ -36,8 +36,8 @@
 - [ ] Array
 - [ ] Array & List
 - [ ] Linked List
-- [ ] 스택(Stack) & 큐(Queue) & 덱(Deque)
-- [ ] 힙(Heap)
+- [ ] 스택(Stack) & 큐(Queue) & 덱(Deque) 지원
+- [ ] 힙(Heap) 지원
 - [ ] 트리(Tree)
 - [ ] 이진탐색트리(Binary Search Tree)
 - [ ] 레드-블랙트리(Red-Black Tree)
@@ -81,13 +81,13 @@
 - [x] IPC(Inter Process Communication)
 - [x] CPU 스케줄링
 - [x] 데드락(DeadLock)
-- [ ] Race Condition
+- [ ] Race Condition 지원
 - [x] 세마포어(Semaphore) & 뮤텍스(Mutex)
-- [ ] 페이징 & 세그먼테이션 (PDF)
+- [ ] 페이징 & 세그먼테이션 (PDF) 지원
 - [x] Blocking, Non-blocking, Synchronous, Asynchronous
 - [x] 페이지 교체 알고리즘
-- [ ] 메모리 관리(Memory Management)
-- [ ] 파일 시스템
+- [ ] 메모리 관리(Memory Management) 지원
+- [ ] 파일 시스템 지원
 
 ### :hatching_chick: Algorithm
 
