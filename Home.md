@@ -16,8 +16,8 @@
 |2023-10-05|CSRF & XSS|로드밸런싱|IPC|트랜잭션 격리 수준|세마포어(Semaphore) & 뮤텍스(Mutex)|
 |2023-10-12|❌1000|TLS/SSL handshake|운영체제란, 프로세스 주소 공간|레디스(Redis)
 |2023-10-26|컴퓨터의 구성|📄익일 시험|이상|||
-|2023-11-05|패리티 비트 & 해밍 코드||스택(Stack) & 큐(Queue) & 덱(Deque)|||
-|2023-11-05|실수 표현(고정소수점&부동 소수점)||힙(Heap)|||
+|2023-11-05|패리티 비트 & 해밍 코드|Array & List|스택(Stack) & 큐(Queue) & 덱(Deque)|||
+|2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|||
 |2023-11-12||||||
 |2023-11-12||||||
 |2023-11-19||||||
@@ -39,7 +39,7 @@
 ### :open_file_folder: Data Structure
 
 - [ ] Array
-- [ ] Array & List
+- [x] Array & List
 - [ ] Linked List
 - [x] 스택(Stack) & 큐(Queue) & 덱(Deque)
 - [x] 힙(Heap)
@@ -52,7 +52,7 @@
 
 ### :package: Database
 
-- [ ] 키(Key) 정리
+- [x] 키(Key) 정리
 - [ ] JOIN
 - [ ] SQL Injection
 - [ ] SQL vs NoSQL
