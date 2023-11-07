@@ -14,12 +14,12 @@
 |2023-09-21|CSR/SSR|❌1000|시스템 콜|마이크로서비스 아키텍처(MSA)|시간복잡도와 공간복잡도, 이분 탐색|
 |2023-09-25|로그레벨|TCP Handshake|인터럽트|❌1000|데드락|
 |2023-10-05|CSRF & XSS|로드밸런싱|IPC|트랜잭션 격리 수준|세마포어(Semaphore) & 뮤텍스(Mutex)|
-|2023-10-12|❌1000|TLS/SSL handshake|운영체제란, 프로세스 주소 공간|레디스(Redis)
-|2023-10-26|컴퓨터의 구성|📄익일 시험|이상|-||
-|2023-11-05|패리티 비트 & 해밍 코드|Array & List|스택(Stack) & 큐(Queue) & 덱(Deque)|-||
-|2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|-||
-|2023-11-12|트라이(Trie)|Linked List||-||
-|2023-11-12|트리(Tree)|JOIN||-||
+|2023-10-12|❌1000|TLS/SSL handshake|운영체제란, 프로세스 주소 공간|레디스(Redis) | ❌1000 |
+|2023-10-26|컴퓨터의 구성|📄익일 시험|이상|-|-|
+|2023-11-05|패리티 비트 & 해밍 코드|Array & List|스택(Stack) & 큐(Queue) & 덱(Deque)|-|삽입 정렬(Insertion Sort)|
+|2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|-|선택 정렬(Selection Sort)|
+|2023-11-12|트라이(Trie)|Linked List||-|네이티브 앱 & 웹 앱 & 하이브리드 앱
+|2023-11-12|트리(Tree)|JOIN||-|거품 정렬(Bubble Sort)|
 |2023-11-19||||-||
 |2023-11-19||||-||
 
@@ -98,8 +98,8 @@
 
 - [x] 시간복잡도와 공간복잡도
 - [ ] 거품 정렬(Bubble Sort)
-- [ ] 선택 정렬(Selection Sort)
-- [ ] 삽입 정렬(Insertion Sort)
+- [x] 선택 정렬(Selection Sort)
+- [x] 삽입 정렬(Insertion Sort)
 - [ ] 퀵 정렬(Quick Sort)
 - [ ] 병합 정렬(Merge Sort)
 - [ ] 힙 정렬(Heap Sort)
