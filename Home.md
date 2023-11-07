@@ -18,8 +18,8 @@
 |2023-10-26|컴퓨터의 구성|📄익일 시험|이상|-||
 |2023-11-05|패리티 비트 & 해밍 코드|Array & List|스택(Stack) & 큐(Queue) & 덱(Deque)|-||
 |2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|-||
-|2023-11-12|트라이(Trie)|||-||
-|2023-11-12|트리(Tree)|||-||
+|2023-11-12|트라이(Trie)|Linked List||-||
+|2023-11-12|트리(Tree)||JOIN|-||
 |2023-11-19||||-||
 |2023-11-19||||-||
 
@@ -40,7 +40,7 @@
 
 - [ ] Array
 - [x] Array & List
-- [ ] Linked List
+- [x] Linked List
 - [x] 스택(Stack) & 큐(Queue) & 덱(Deque)
 - [x] 힙(Heap)
 - [x] 트리(Tree)
@@ -53,7 +53,7 @@
 ### :package: Database
 
 - [x] 키(Key) 정리
-- [ ] JOIN
+- [x] JOIN
 - [ ] SQL Injection
 - [ ] SQL vs NoSQL
 - [x] 정규화(Nomalization)
