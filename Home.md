@@ -43,7 +43,7 @@
 - [ ] Linked List
 - [x] 스택(Stack) & 큐(Queue) & 덱(Deque)
 - [x] 힙(Heap)
-- [ ] 트리(Tree)
+- [x] 트리(Tree)
 - [ ] 이진탐색트리(Binary Search Tree)
 - [ ] 레드-블랙트리(Red-Black Tree)
 - [ ] 해시(Hash)
