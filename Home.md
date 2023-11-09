@@ -18,8 +18,8 @@
 |2023-10-26|컴퓨터의 구성|📄익일 시험|이상|-|-|
 |2023-11-05|패리티 비트 & 해밍 코드|Array & List|스택(Stack) & 큐(Queue) & 덱(Deque)|-|삽입 정렬(Insertion Sort)|
 |2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|-|선택 정렬(Selection Sort)|
-|2023-11-12|트라이(Trie)|Linked List||-|네이티브 앱 & 웹 앱 & 하이브리드 앱
-|2023-11-12|트리(Tree)|JOIN||-|거품 정렬(Bubble Sort)|
+|2023-11-12|트라이(Trie)|Linked List|페이징 & 세그먼테이션 (PDF)|-|네이티브 앱 & 웹 앱 & 하이브리드 앱
+|2023-11-12|트리(Tree)|JOIN|메모리 관리|-|거품 정렬(Bubble Sort)|
 |2023-11-19||||-||
 |2023-11-19||||-||
 
@@ -88,10 +88,10 @@
 - [x] 데드락(DeadLock)
 - [ ] Race Condition
 - [x] 세마포어(Semaphore) & 뮤텍스(Mutex)
-- [ ] 페이징 & 세그먼테이션 (PDF)
+- [x] 페이징 & 세그먼테이션 (PDF)
 - [x] Blocking, Non-blocking, Synchronous, Asynchronous
 - [x] 페이지 교체 알고리즘
-- [ ] 메모리 관리(Memory Management)
+- [x] 메모리 관리(Memory Management)
 - [ ] 파일 시스템 지원
 
 ### :hatching_chick: Algorithm
