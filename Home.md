@@ -20,8 +20,8 @@
 |2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|-|선택 정렬(Selection Sort)|
 |2023-11-12|트라이(Trie)|Linked List|페이징 & 세그먼테이션 (PDF)|-|네이티브 앱 & 웹 앱 & 하이브리드 앱
 |2023-11-12|트리(Tree)|JOIN|메모리 관리|-|거품 정렬(Bubble Sort)|
-|2023-11-19||||-||
-|2023-11-19||||-||
+|2023-11-19||SQL vs NoSQL||-||
+|2023-11-19||해시(Hash)||-||
 
 <br/>
 
@@ -46,7 +46,7 @@
 - [x] 트리(Tree)
 - [ ] 이진탐색트리(Binary Search Tree)
 - [ ] 레드-블랙트리(Red-Black Tree)
-- [ ] 해시(Hash)
+- [x] 해시(Hash)
 - [x] 트라이(Trie)
 - [ ] B-Tree & B+Tree
 
@@ -55,7 +55,7 @@
 - [x] 키(Key) 정리
 - [x] JOIN
 - [ ] SQL Injection
-- [ ] SQL vs NoSQL
+- [x] SQL vs NoSQL
 - [x] 정규화(Nomalization)
 - [x] 이상(Anomaly)
 - [x] 인덱스(INDEX)
