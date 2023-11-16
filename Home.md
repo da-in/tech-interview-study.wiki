@@ -20,8 +20,8 @@
 |2023-11-05|실수 표현(고정소수점&부동 소수점)|키(Key) 정리|힙(Heap)|-|선택 정렬(Selection Sort)|
 |2023-11-12|트라이(Trie)|Linked List|페이징 & 세그먼테이션 (PDF)|-|네이티브 앱 & 웹 앱 & 하이브리드 앱
 |2023-11-12|트리(Tree)|JOIN|메모리 관리|-|거품 정렬(Bubble Sort)|
-|2023-11-19||SQL vs NoSQL|Race Condition|-||
-|2023-11-19||해시(Hash)|파일 시스템 지원|-||
+|2023-11-19|중앙처리장치(CPU) 작동 원리|SQL vs NoSQL|Race Condition|-||
+|2023-11-19|ARM 프로세서|해시(Hash)|파일 시스템 지원|-||
 
 <br/>
 
@@ -30,11 +30,11 @@
 ### :desktop_computer: Computer Architecture
 
 - [x] 컴퓨터의 구성
-- [ ] 중앙처리장치(CPU) 작동 원리
+- [x] 중앙처리장치(CPU) 작동 원리
 - [ ] 캐시 메모리
 - [x] 실수 표현(고정소수점&부동 소수점)
 - [x] 패리티 비트 & 해밍 코드
-- [ ] ARM 프로세서
+- [x] ARM 프로세서
 
 ### :open_file_folder: Data Structure
 
